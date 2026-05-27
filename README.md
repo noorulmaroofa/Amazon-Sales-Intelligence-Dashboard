@@ -1,4 +1,4 @@
-````md
+
 # 📊 End-to-End Amazon Sales Intelligence Dashboard
 
 ## 🚀 Project Overview
@@ -537,4 +537,4 @@ The **Amazon Sales Intelligence Dashboard** successfully converts raw transactio
 This project demonstrates strong practical skills in end-to-end data analytics and business intelligence development.
 
 ---
-````
+
